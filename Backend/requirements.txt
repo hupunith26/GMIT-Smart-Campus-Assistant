@@ -1,0 +1,12 @@
+flask
+flask-cors
+python-dotenv
+sentence-transformers
+scikit-learn
+faiss-cpu
+google-generativeai
+numpy
+supabase
+selenium
+webdriver-manager
+gunicorn

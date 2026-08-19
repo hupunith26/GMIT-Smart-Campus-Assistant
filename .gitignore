@@ -1,0 +1,38 @@
+# Environment files
+.env
+.env.*
+!.env.example
+*.env
+
+# Node & Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Databases & Runtime Logs
+*.log
+queries.db
+Backend/queries.db
+*.sqlite
+*.sqlite3
+
+# OS Files
+.DS_Store
+Thumbs.db
